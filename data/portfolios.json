@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Aarav",
+    "note": "Example investor (made-up amounts): five popular funds from four fund houses, believes he is diversified.",
+    "funds": {
+      "Parag Parikh Flexi Cap Fund": 70000,
+      "HDFC Flexi Cap Fund": 50000,
+      "SBI Large Cap Fund": 50000,
+      "Nippon India Large Cap Fund": 50000,
+      "HDFC ELSS - Tax Saver Fund": 30000
+    }
+  },
+  {
+    "name": "Meera",
+    "note": "Example investor (made-up amounts): chases small and mid caps across three fund houses.",
+    "funds": {
+      "Nippon India Small Cap Fund": 60000,
+      "HDFC Small Cap Fund": 40000,
+      "SBI Smallcap Fund": 40000,
+      "HDFC Mid Cap Fund": 30000
+    }
+  },
+  {
+    "name": "Kabir",
+    "note": "Example investor (made-up amounts): an index fund plus two active large-cap funds.",
+    "funds": {
+      "HDFC Nifty 50 Index Fund": 100000,
+      "SBI Large Cap Fund": 50000,
+      "Nippon India Large Cap Fund": 50000
+    }
+  }
+]

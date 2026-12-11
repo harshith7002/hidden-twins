@@ -1,0 +1,3 @@
+[console_scripts]
+hidden-twins = hidden_twins.cli:main
+hidden-twins-mcp = hidden_twins.mcp_server:main

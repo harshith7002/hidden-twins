@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hidden-twins": {
+      "command": "hidden-twins-mcp",
+      "args": []
+    }
+  }
+}
