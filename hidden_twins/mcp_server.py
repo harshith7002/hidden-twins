@@ -119,7 +119,14 @@ def run_cypher(query: str, params: dict | None = None, limit: int = 100) -> dict
 
 
 def main():
-    mcp.run()
+    global _conn
+    try:
+        mcp.run()
+    finally:
+        # Close before interpreter shutdown; otherwise Relate's native handle is freed too late.
+        if _conn is not None:
+            _conn.close()
+            _conn = None
 
 
 if __name__ == "__main__":
