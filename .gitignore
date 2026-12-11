@@ -5,3 +5,4 @@ __pycache__/
 *.rl-wal
 *.rl-shm
 .claude/
+*.egg-info/
